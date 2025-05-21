@@ -122,7 +122,5 @@ HopeConnect is a web-based humanitarian management platform designed to organize
 
 ---
 
-## ✅ Summary
-HopeConnect is a fully integrated humanitarian platform built with modern technologies and secure design principles. It provides end-to-end support for orphan care, donations, emergency relief, and volunteer coordination — with user role control and transparency at its core.
 
 ---
