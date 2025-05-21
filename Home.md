@@ -17,7 +17,43 @@ HopeConnect is a web-based humanitarian management platform designed to organize
 - **Security**: Role-based access control (RBAC) using middleware
 
 ---
+# 🏗️ Architecture and Database Design
 
+This document outlines the core architectural structure and the database schema for the **HopeConnect** backend system.
+
+---
+
+## ⚙️ Architecture and Justification
+
+The project follows a clean **MVC (Model-View-Controller)** structure, which separates concerns and improves overall maintainability.
+
+### 🔧 MVC Breakdown
+
+- **Models**:  
+  Handle all database interactions, queries, and schema definitions.
+
+- **Controllers**:  
+  Manage business logic and handle incoming requests and outgoing responses.
+
+- **Routes**:  
+  Define API endpoints and apply necessary middleware for authentication, validation, etc.
+
+### ✅ Justification
+
+The MVC architecture was chosen for the following reasons:
+
+- ✅ **Maintainability**: Isolating responsibilities allows easier code updates and debugging.  
+- ✅ **Testability**: Logic and endpoints can be unit tested independently.  
+- ✅ **Clarity**: Each component has a clear role, making the codebase easier to understand and collaborate on.
+
+---
+
+## 🗄️ Database and Schema Overview
+
+- **Database System**: MySQL  
+- **Database Name**: `proj`
+
+---
 ## 🗃️ Database Tables Overview
 
 1. **users** (`id`, `username`, `password_hash`, `role_name`)
@@ -122,5 +158,3 @@ HopeConnect is a web-based humanitarian management platform designed to organize
 
 ---
 
-
----
