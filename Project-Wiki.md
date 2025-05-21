@@ -62,6 +62,33 @@ To access any **protected API endpoint**, you must use your authentication token
 Key:    Authorization  
 Value:  Bearer “paste your token here”
 
+---
+# 🌐 External APIs
+
+## 🔄 Current Integration Status
+
+As of now, **no external APIs are integrated** into the HopeConnect system.
+
+---
+
+## 📦 Designed for Future Integration
+
+The system architecture is built with extensibility in mind and is ready to support integration with third-party APIs in the future, including:
+
+- **💳 Payment Gateways**  
+  For processing online donations securely.  
+  _Examples_: [Stripe](https://stripe.com/), [PayPal](https://www.paypal.com/)
+
+- **🗺️ Geolocation API**  
+  To enable mapping features such as locating:
+  - Emergency campaigns
+  - Donor impact zones
+  - Orphan housing areas  
+  _Example_: [Google Maps API](https://developers.google.com/maps)
+
+---
+
+This forward-compatible design ensures that integrating new services in the future will be efficient and non-disruptive to the current system.
 
 ---
 ## ✅ Summary
