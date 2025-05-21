@@ -58,6 +58,11 @@ To access any **protected API endpoint**, you must use your authentication token
 2. Go to the **Headers** tab in your request.
 3. Add the following key-value pair:
 
+
+Key:    Authorization  
+Value:  Bearer “paste your token here”
+
+
 ---
 ## ✅ Summary
 HopeConnect is a fully integrated humanitarian platform built with modern technologies and secure design principles. It provides end-to-end support for orphan care, donations, emergency relief, and volunteer coordination — with user role control and transparency at its core.
